@@ -4,6 +4,12 @@ This repository contains the Python scripts accompanying the manuscript
 *Functions with several Walsh amplitudes: bounds and constructions*, by
 Egemen Çeken, Emek Demirci Akarsu, Tuğba Navdar Günay, Ahmet Sınak, and Oğuz Yayla.
 
+## Manuscript
+
+[Read the full manuscript (PDF)](manuscript.pdf)
+
+The manuscript was submitted to the IACR Cryptology ePrint Archive on December 11, 2026, and is currently awaiting posting.
+
 The scripts reproduce the computational checks and searches described in the
 manuscript. Walsh coefficients are represented exactly as integer pairs
 in Z[ω], where ω = exp(2πi/3), with ω² + ω + 1 = 0. The squared absolute value
